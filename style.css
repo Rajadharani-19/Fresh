@@ -1,0 +1,200 @@
+.fresh {
+  font-family: "Lato", sans-serif;
+  width: 1500px;
+  margin: 0 auto;
+}
+.fresh .header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #3B3B3B;
+  color: white;
+}
+.fresh .header a {
+  margin-left: 50px;
+  margin-top: 17px;
+  margin-bottom: 25px;
+  font-size: 37px;
+  font-weight: 600;
+}
+.fresh .header .menu ul {
+  margin-top: 30px;
+  margin-right: 55px;
+}
+.fresh .header .menu ul li {
+  display: inline;
+  padding: 20px;
+  font-size: 12px;
+}
+.fresh .banner1 {
+  background-color: #13A89E;
+  text-align: center;
+  padding: 30px;
+  color: white;
+}
+.fresh .banner1 h1 {
+  font-size: 60px;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  font-weight: 900;
+}
+.fresh .banner1 p {
+  font-size: 27.5px;
+  line-height: 1.7;
+  width: 87%;
+  margin: 0 auto;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 300;
+}
+.fresh .banner1 .button {
+  margin-bottom: 70px;
+  border: none;
+  padding-top: 10px;
+}
+.fresh .banner1 .button button {
+  padding: 10px;
+  border: 1px solid #E0E0E0;
+  color: hsl(0, 1%, 20%);
+  border-radius: 8px;
+  margin-left: 10px;
+  font-size: 20px;
+  width: 120px;
+  height: 45px;
+}
+.fresh .banner1 .button .button2 {
+  border: 1px solid #2D2D2D;
+  background-color: #2D2D2D;
+  border-radius: 8px;
+  color: hsl(0, 0%, 72.55%);
+  font-size: 20px;
+  padding: 10px;
+  width: 180px;
+  height: 45px;
+}
+.fresh .design {
+  background-image: url(image/carousel-border.png);
+  background-repeat: repeat-x;
+  height: 10px;
+}
+.fresh .text h2 {
+  margin-left: 30px;
+  padding-bottom: 10px;
+  color: #3B3B3B;
+}
+.fresh .border-bottom {
+  border-bottom: 0.5px solid hsl(0, 7%, 89%);
+  margin-left: 30px;
+  margin-top: -22px;
+  margin-right: 3%;
+}
+.fresh .grid-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  padding-top: 20px;
+  margin-left: 30px;
+}
+.fresh .grid-card .card {
+  width: 300px;
+  text-align: center;
+  font-size: 18px;
+}
+.fresh .grid-card .card a {
+  color: #13A89E;
+}
+.fresh .text1 h2 {
+  padding-top: 20px;
+  margin-left: 30px;
+  padding-bottom: 10px;
+  color: #3B3B3B;
+}
+.fresh .img-card {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr 1fr;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 10px;
+  padding-bottom: 50px;
+}
+.fresh .img-card img {
+  border: 2px solid #dddddd;
+  border-radius: 8px;
+  padding: 5px;
+  margin-top: 10px;
+  box-shadow: #dddddd;
+  margin-left: 30px;
+}
+.fresh .border-bottom-card {
+  border-bottom: 0.5px solid hsl(0, 7%, 89%);
+  margin-left: 30px;
+  margin-right: 30px;
+}
+.fresh .text3 h2 {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 50px;
+  color: #3B3B3B;
+  padding-bottom: 12px;
+}
+.fresh footer .main-footer .social-links {
+  display: grid;
+  grid-template-columns: 1fr 500px 1fr;
+  background-color: #3B3B3B;
+  gap: 20px;
+  color: rgb(154, 151, 151);
+  padding-top: 20px;
+}
+.fresh footer .main-footer .social-links .column1 .link-column h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.fresh footer .main-footer .social-links .column1 .link-column h3 img {
+  margin-left: 50px;
+}
+.fresh footer .main-footer .social-links .column1 .menu-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.fresh footer .main-footer .social-links .column1 .menu-main .footer-menu {
+  list-style-type: none;
+  margin-top: -14px;
+}
+.fresh footer .main-footer .social-links .column1 .menu-main .footer-menu li {
+  padding: 10px;
+}
+.fresh footer .main-footer .social-links .column1 .menu-main .footer-menu li a {
+  color: rgb(154, 151, 151);
+  border-bottom: 1px solid rgb(154, 151, 151);
+  text-decoration: none;
+  padding-bottom: 10px;
+  display: block;
+}
+.fresh footer .main-footer .social-links .column2 h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.fresh footer .main-footer .social-links .column2 .icon a img {
+  padding: 5px;
+}
+.fresh footer .main-footer .social-links .column3 h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.fresh footer .footer-bottom {
+  background-color: #2D2D2D;
+  padding: 10px;
+}
+.fresh footer .footer-bottom a {
+  list-style-type: none;
+  display: inline;
+  margin-right: 15px;
+  border-right: 1px solid rgb(154, 151, 151);
+  padding-right: 20px;
+  color: rgb(154, 151, 151);
+  text-decoration: none;
+}
+.fresh footer .footer-bottom a:last-child {
+  border: none;
+}/*# sourceMappingURL=style.css.map */
